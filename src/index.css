@@ -1,0 +1,8 @@
+/* Que el canvas ocupe toda la pantalla */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+canvas {
+  display: block;
+}
